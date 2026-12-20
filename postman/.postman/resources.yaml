@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 328e884c-4b35-4d18-828b-8a618ae1296e
+
+localResources:
+  collections:
+    - ../Student Management API
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Student Management API: 5b803072-b6c3-442c-b242-c8209101bba3

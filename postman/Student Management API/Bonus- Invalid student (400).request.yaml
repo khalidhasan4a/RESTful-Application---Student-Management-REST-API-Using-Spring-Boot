@@ -1,0 +1,17 @@
+$kind: http-request
+name: "Bonus: Invalid student (400)"
+url: "{{baseUrl}}/api/students"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "id": 102,
+      "name": "",
+      "email": "not-an-email",
+      "department": "CSE",
+      "semester": "5th"
+    }
+order: 7000

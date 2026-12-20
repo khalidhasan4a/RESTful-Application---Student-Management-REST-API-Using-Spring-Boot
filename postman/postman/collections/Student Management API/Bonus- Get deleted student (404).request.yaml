@@ -1,0 +1,5 @@
+$kind: http-request
+name: "Bonus: Get deleted student (404)"
+url: "{{baseUrl}}/api/students/101"
+method: GET
+order: 6000

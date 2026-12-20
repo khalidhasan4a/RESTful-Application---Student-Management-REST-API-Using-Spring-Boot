@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/api/students/101"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Rahim Ahmed",
+      "email": "rahim.ahmed@gmail.com",
+      "department": "CSE",
+      "semester": "6th"
+    }
+order: 4000
