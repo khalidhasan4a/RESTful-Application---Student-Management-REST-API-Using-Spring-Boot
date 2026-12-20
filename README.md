@@ -23,10 +23,10 @@ java -jar target/student-management-api-0.0.1-SNAPSHOT.jar
 ## Student JSON
 ```json
 {
-  "id": 101,
-  "name": "Rahim Ahmed",
-  "email": "rahim@gmail.com",
-  "department": "CSE",
+  "id": IT24013,
+  "name": "Md. Khalid Hasan",
+  "email": "it24013@mbstu.ac.bd",
+  "department": "ICT",
   "semester": "5th"
 }
 ```
