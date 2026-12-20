@@ -3,6 +3,9 @@
 A simple RESTful web application built with Java, Spring Boot, Spring Web and Maven.
 It performs CRUD operations on student records. Data is kept in memory (a `LinkedHashMap`), so no database is needed.
 
+PDF : [Student_Management_API_Report.pdf](https://github.com/user-attachments/files/36620900/Student_Management_API_Report.pdf)
+
+
 ## Requirements
 - JDK 17 or newer
 - Maven 3.6+ (or use the Maven bundled with your IDE)
